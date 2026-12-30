@@ -8,3 +8,6 @@ Learning GitHub Pull Requests-2
 
 This project demonstrates collaborative development using GitHub.
 
+## Contributors
+
+Thanks for collaborating on this project.
